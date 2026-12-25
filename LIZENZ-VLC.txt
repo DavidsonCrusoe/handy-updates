@@ -1,0 +1,3 @@
+vlc-3.6.5-arm64.zip enthält unveränderte Programmteile (nur ohne Debug-Angaben) aus libvlc-all 3.6.5 für Android.
+Copyright VideoLAN und VLC-Autoren, Lizenz LGPL 2.1 oder neuer: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+Quellcode: https://code.videolan.org/videolan/libvlcjni und https://code.videolan.org/videolan/vlc
